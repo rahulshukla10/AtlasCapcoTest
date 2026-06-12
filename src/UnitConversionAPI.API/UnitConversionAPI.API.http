@@ -1,0 +1,6 @@
+@UnitConversionAPI.API_HostAddress = http://localhost:5107
+
+GET {{UnitConversionAPI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
